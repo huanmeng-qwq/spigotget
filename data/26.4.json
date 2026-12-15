@@ -1,15 +1,15 @@
 {
-	"name": "4675",
-	"description": "Jenkins build 4675",
+	"name": "4678",
+	"description": "Jenkins build 4678",
 	"refs": {
 		"BuildData": "08dde47dd893a67a1fda1e4c0b5d647b2542cdf0",
-		"Bukkit": "f163942b4ccf0a93ce46a037c65fef7d4856b13c",
-		"CraftBukkit": "a182d492ed6a734d2965715b443ac6a4380df6d0",
-		"Spigot": "5ec138d3e4b6fd8478626dbefa9747e25c5f4d1f"
+		"Bukkit": "b4173e85771275c1997ff077596d19e5738c0747",
+		"CraftBukkit": "c0953e42ae54c6e2be1210b8a6a4feb302e7cbd6",
+		"Spigot": "5a3158f2a859f37698d8f083d36752e81de24bd9"
 	},
 	"hashes": {
-		"CraftBukkit": "f8b1c7c8254daf3f5ac6afd4df5b402f6823b452191811d0c20e1cd6bf20ef03",
-		"Spigot": "1ec24eba498bf9145c89a1bbe3796705723b1c1bd43a98593af0d30f8452b348"
+		"CraftBukkit": "3ee2e0dfa2e0ff2247365ad9083ba2cb6d476dd06f076ff1b217d5b2c5e0cf02",
+		"Spigot": "779450d3e7d4c1412dd3347941df60de5d775856124e4a992fa4aa701edf6028"
 	},
 	"toolsVersion": 197,
 	"javaVersions": [69, 71]
