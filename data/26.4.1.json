@@ -1,0 +1,16 @@
+{
+	"name": "4679",
+	"description": "Jenkins build 4679",
+	"refs": {
+		"BuildData": "adc604b920c24b9412cc357c3b54c1f8dbd80a79",
+		"Bukkit": "c5e0cdf04497d41ff26a6fb403e2d64719079841",
+		"CraftBukkit": "61313dc6f8bb6b4a93ad9030d7580b6c5c697278",
+		"Spigot": "1e5f11647b8f2905c91f3b409c811704c262254e"
+	},
+	"hashes": {
+		"CraftBukkit": "1b5296cd05ac62cee3da0dfee9d208f0d67cf99d164909ca3b6f8a5c2a6e88fa",
+		"Spigot": "5c780b03a383c46f5879d0fe6339aac60a748a032d302204133d179308300837"
+	},
+	"toolsVersion": 197,
+	"javaVersions": [69, 71]
+}
